@@ -1,0 +1,70 @@
+Copyright (c) 2026 Almost Magic Tech Lab
+
+LICENCE SCOPE FOR THIS REPOSITORY
+================================
+
+This repository holds the Socrates and Donuts application together with other
+Almost Magic Tech Lab workspace and archive material, vendored dependencies and
+build output that are not part of the Socrates and Donuts product.
+
+1. Socrates and Donuts application code is licensed under the MIT License
+   (reproduced in Appendix A). This covers these paths:
+
+     src/
+     backend/            (excluding compiled __pycache__ files)
+     public/
+     e2e/
+     index.html
+     package.json
+     package-lock.json
+     vite.config.ts
+     tsconfig.json
+     tsconfig.node.json
+     tailwind.config.js
+     postcss.config.js
+     .github/workflows/deploy.yml
+
+2. Original Socrates and Donuts written content is licensed under the Creative
+   Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0),
+   https://creativecommons.org/licenses/by-nc/4.0/ , whose full legal code is in
+   LICENSE-CONTENT. This covers the reflection questions, prompts, help text and
+   original guidance written for the app (for example in
+   backend/app/data/questions.py and src/features/*/help.ts) and the product
+   documents in product/.
+
+3. Everything else in this repository, including node_modules/, dist/, assets/,
+   AMTL-Documentation/, the other product directories, old-site-backup/ and
+   specs-backup/: no licence is granted. All rights reserved by Almost Magic
+   Tech Lab, except where a file or directory carries its own licence notice
+   (for example "Touchstone/LICENSE"), which continues to apply to that material
+   only.
+
+4. Third-party material. Vendored dependencies in node_modules/ keep their own
+   licences. Quotations in the wisdom feed that are attributed to other authors
+   are not licensed by Almost Magic Tech Lab.
+
+------------------------------------------------------------------------
+APPENDIX A: MIT License (applies to the Socrates and Donuts code listed above)
+------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Almost Magic Tech Lab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

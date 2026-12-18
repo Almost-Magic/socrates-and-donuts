@@ -71,3 +71,12 @@ This confirms a reachable page, not release readiness. Review current app behavi
 - remove unrelated workspace/archive material from a clean product repo;
 - add tests for the vault, crisis banner, and local storage;
 - add desktop/mobile screenshots to the README.
+
+## Licence
+
+This repository mixes the Socrates and Donuts app with other Almost Magic Tech Lab workspace material, so the licence is scoped by path. See [LICENSE](LICENSE) for the exact list.
+
+- **Socrates and Donuts application code** (`src/`, `backend/`, `public/`, `e2e/` and the root build files listed in LICENSE): [MIT License](LICENSE).
+- **Original Socrates and Donuts written content** (reflection questions, prompts, help text, original guidance and the documents in `product/`): [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). See [LICENSE-CONTENT](LICENSE-CONTENT).
+- **Everything else in this repository** (`node_modules/` keeps its own third-party licences; other workspace, archive and product directories): no licence is granted; all rights reserved by Almost Magic Tech Lab, except where a file or directory carries its own licence notice.
+- Quotations attributed to other authors in the wisdom feed are not licensed by Almost Magic Tech Lab.
